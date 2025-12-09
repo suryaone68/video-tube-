@@ -1,0 +1,10 @@
+*.env // kisi b tarike ki env file 
+
+.env // isme b nhi 
+.env.* // env releted 
+
+
+/.vscode // vs code setting ko kbhi nhi
+
+/node_module 
+./dist 
